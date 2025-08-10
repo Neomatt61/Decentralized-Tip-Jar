@@ -130,7 +130,6 @@
         tip-count: (+ (get tip-count jar-info) u1)
       })
     )
-    
     ;; Update tip counter for the jar
     (map-set jar-tip-counter
       { jar-id: jar-id }
