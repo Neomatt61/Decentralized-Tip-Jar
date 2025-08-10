@@ -168,7 +168,6 @@
 (define-read-only (get-next-jar-id)
   (var-get next-jar-id)
 )
-
 ;; Get jar's tip counter
 (define-read-only (get-jar-tip-count (jar-id uint))
   (map-get? jar-tip-counter { jar-id: jar-id })
