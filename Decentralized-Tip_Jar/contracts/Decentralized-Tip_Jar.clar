@@ -121,7 +121,6 @@
         timestamp: timestamp
       }
     )
-    
     ;; Update jar statistics
     (map-set jars
       { jar-id: jar-id }
