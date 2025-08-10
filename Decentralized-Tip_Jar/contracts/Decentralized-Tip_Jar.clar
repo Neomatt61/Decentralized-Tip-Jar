@@ -149,7 +149,6 @@
 )
 
 ;; Read-only functions
-
 ;; Get jar information
 (define-read-only (get-jar (jar-id uint))
   (map-get? jars { jar-id: jar-id })
