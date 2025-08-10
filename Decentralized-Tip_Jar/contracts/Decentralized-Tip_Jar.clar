@@ -158,7 +158,6 @@
 (define-read-only (get-tip (jar-id uint) (tip-id uint))
   (map-get? tips { jar-id: jar-id, tip-id: tip-id })
 )
-
 ;; Get user's total tips given
 (define-read-only (get-user-tips (user principal))
   (default-to { total-given: u0, tips-count: u0 } 
