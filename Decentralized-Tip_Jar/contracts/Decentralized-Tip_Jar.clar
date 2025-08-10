@@ -192,7 +192,6 @@
 )
 
 ;; Administrative functions
-
 ;; Update contract owner (only current owner)
 (define-public (set-contract-owner (new-owner principal))
   (begin
