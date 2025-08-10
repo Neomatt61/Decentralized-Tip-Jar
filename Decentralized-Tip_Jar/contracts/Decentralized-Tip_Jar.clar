@@ -94,7 +94,6 @@
     (ok jar-id)
   )
 )
-
 ;; Send a tip to a jar
 (define-public (send-tip (jar-id uint) (amount uint) (message (string-ascii 200)))
   (let
